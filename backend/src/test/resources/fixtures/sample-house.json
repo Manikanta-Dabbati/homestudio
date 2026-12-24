@@ -30,7 +30,7 @@
   ],
   "walls": [
     {
-      "id": "sh-wall-9",
+      "id": "sh-wall-21",
       "floorId": "floor-upper",
       "start": {
         "x": 4,
@@ -47,7 +47,7 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "c07ee87f-3bba-4292-a428-ab72297fb430",
+      "id": "sh-wall-29",
       "floorId": "floor-upper",
       "start": {
         "x": 10,
@@ -64,7 +64,7 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "sh-wall-10",
+      "id": "sh-wall-35",
       "floorId": "floor-upper",
       "start": {
         "x": 16,
@@ -81,7 +81,7 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "afdf0304-44e3-4e08-adf0-d31ee9d762b8",
+      "id": "sh-wall-36",
       "floorId": "floor-upper",
       "start": {
         "x": 16,
@@ -98,7 +98,7 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "sh-wall-11",
+      "id": "sh-wall-34",
       "floorId": "floor-upper",
       "start": {
         "x": 16,
@@ -115,7 +115,7 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "38a37b9c-0623-432e-bd18-cd88b12bd76e",
+      "id": "sh-wall-28",
       "floorId": "floor-upper",
       "start": {
         "x": 12.5,
@@ -132,7 +132,7 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "ad3a4e10-7c80-4549-a4f5-a123ff3e96b7",
+      "id": "sh-wall-25",
       "floorId": "floor-upper",
       "start": {
         "x": 8.5,
@@ -149,7 +149,7 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "sh-wall-12",
+      "id": "sh-wall-24",
       "floorId": "floor-upper",
       "start": {
         "x": 4,
@@ -166,7 +166,7 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "c20dbf9e-8a26-433d-8e62-a486e611f995",
+      "id": "sh-wall-22",
       "floorId": "floor-upper",
       "start": {
         "x": 4,
@@ -174,6 +174,142 @@
       },
       "end": {
         "x": 4,
+        "y": 10
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-23",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 4,
+        "y": 15
+      },
+      "end": {
+        "x": 8.5,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-26",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 8.5,
+        "y": 15
+      },
+      "end": {
+        "x": 10,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-31",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 10,
+        "y": 15
+      },
+      "end": {
+        "x": 12.5,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-32",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 12.5,
+        "y": 15
+      },
+      "end": {
+        "x": 16,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-30",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 10,
+        "y": 10
+      },
+      "end": {
+        "x": 10,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-27",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 8.5,
+        "y": 15
+      },
+      "end": {
+        "x": 8.5,
+        "y": 20
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-33",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 12.5,
+        "y": 15
+      },
+      "end": {
+        "x": 12.5,
+        "y": 20
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-5",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 4,
+        "y": 10
+      },
+      "end": {
+        "x": 10,
         "y": 10
       },
       "thickness": 0.2,
@@ -184,7 +320,143 @@
     },
     {
       "id": "sh-wall-13",
-      "floorId": "floor-upper",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 10,
+        "y": 10
+      },
+      "end": {
+        "x": 16,
+        "y": 10
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-19",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 16,
+        "y": 10
+      },
+      "end": {
+        "x": 16,
+        "y": 15
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-20",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 16,
+        "y": 15
+      },
+      "end": {
+        "x": 16,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-18",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 16,
+        "y": 20
+      },
+      "end": {
+        "x": 12.5,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-12",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 12.5,
+        "y": 20
+      },
+      "end": {
+        "x": 8.5,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-9",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 8.5,
+        "y": 20
+      },
+      "end": {
+        "x": 4,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-8",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 4,
+        "y": 20
+      },
+      "end": {
+        "x": 4,
+        "y": 15
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-6",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 4,
+        "y": 15
+      },
+      "end": {
+        "x": 4,
+        "y": 10
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-7",
+      "floorId": "floor-ground",
       "start": {
         "x": 4,
         "y": 15
@@ -200,8 +472,8 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "811ed55f-a65b-482c-a159-cf238ace35d1",
-      "floorId": "floor-upper",
+      "id": "sh-wall-10",
+      "floorId": "floor-ground",
       "start": {
         "x": 8.5,
         "y": 15
@@ -217,8 +489,8 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "ad494969-d203-4338-adb2-02946f872c1a",
-      "floorId": "floor-upper",
+      "id": "sh-wall-15",
+      "floorId": "floor-ground",
       "start": {
         "x": 10,
         "y": 15
@@ -234,8 +506,8 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "7b48130d-62a7-45ab-a0c5-17af53ddc9b0",
-      "floorId": "floor-upper",
+      "id": "sh-wall-16",
+      "floorId": "floor-ground",
       "start": {
         "x": 12.5,
         "y": 15
@@ -252,7 +524,7 @@
     },
     {
       "id": "sh-wall-14",
-      "floorId": "floor-upper",
+      "floorId": "floor-ground",
       "start": {
         "x": 10,
         "y": 10
@@ -268,8 +540,8 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "sh-wall-15",
-      "floorId": "floor-upper",
+      "id": "sh-wall-11",
+      "floorId": "floor-ground",
       "start": {
         "x": 8.5,
         "y": 15
@@ -285,8 +557,8 @@
       "rightMaterialId": "mat-paint-white"
     },
     {
-      "id": "sh-wall-16",
-      "floorId": "floor-upper",
+      "id": "sh-wall-17",
+      "floorId": "floor-ground",
       "start": {
         "x": 12.5,
         "y": 15
@@ -305,278 +577,6 @@
       "id": "sh-wall-1",
       "floorId": "floor-ground",
       "start": {
-        "x": 4,
-        "y": 10
-      },
-      "end": {
-        "x": 10,
-        "y": 10
-      },
-      "thickness": 0.2,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-facade-stucco",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "d5a032f4-e90d-4c9a-a092-eb1ebb3ce5ea",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 10,
-        "y": 10
-      },
-      "end": {
-        "x": 16,
-        "y": 10
-      },
-      "thickness": 0.2,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-facade-stucco",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "sh-wall-2",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 16,
-        "y": 10
-      },
-      "end": {
-        "x": 16,
-        "y": 15
-      },
-      "thickness": 0.2,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-facade-stucco",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "d311d854-1e00-4f60-9196-b0255a440277",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 16,
-        "y": 15
-      },
-      "end": {
-        "x": 16,
-        "y": 20
-      },
-      "thickness": 0.2,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-facade-stucco",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "sh-wall-3",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 16,
-        "y": 20
-      },
-      "end": {
-        "x": 12.5,
-        "y": 20
-      },
-      "thickness": 0.2,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-facade-stucco",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "ee1b7a9a-880b-4ee0-a7cc-bfc663374d03",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 12.5,
-        "y": 20
-      },
-      "end": {
-        "x": 8.5,
-        "y": 20
-      },
-      "thickness": 0.2,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-facade-stucco",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "a28aaf2a-871b-4c67-b262-28c6908ee0df",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 8.5,
-        "y": 20
-      },
-      "end": {
-        "x": 4,
-        "y": 20
-      },
-      "thickness": 0.2,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-facade-stucco",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "sh-wall-4",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 4,
-        "y": 20
-      },
-      "end": {
-        "x": 4,
-        "y": 15
-      },
-      "thickness": 0.2,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-facade-stucco",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "6844df00-f22a-4f66-a03f-9138bd555015",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 4,
-        "y": 15
-      },
-      "end": {
-        "x": 4,
-        "y": 10
-      },
-      "thickness": 0.2,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-facade-stucco",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "sh-wall-5",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 4,
-        "y": 15
-      },
-      "end": {
-        "x": 8.5,
-        "y": 15
-      },
-      "thickness": 0.15,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-paint-white",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "191cdd9a-8ee2-4a98-ae3a-b5f2c06d1e4d",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 8.5,
-        "y": 15
-      },
-      "end": {
-        "x": 10,
-        "y": 15
-      },
-      "thickness": 0.15,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-paint-white",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "230ffc91-c3ff-4aeb-8115-a635880a1f28",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 10,
-        "y": 15
-      },
-      "end": {
-        "x": 12.5,
-        "y": 15
-      },
-      "thickness": 0.15,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-paint-white",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "4f833019-9347-4e9a-8231-4933822b82ae",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 12.5,
-        "y": 15
-      },
-      "end": {
-        "x": 16,
-        "y": 15
-      },
-      "thickness": 0.15,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-paint-white",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "sh-wall-6",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 10,
-        "y": 10
-      },
-      "end": {
-        "x": 10,
-        "y": 15
-      },
-      "thickness": 0.15,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-paint-white",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "sh-wall-7",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 8.5,
-        "y": 15
-      },
-      "end": {
-        "x": 8.5,
-        "y": 20
-      },
-      "thickness": 0.15,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-paint-white",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "sh-wall-8",
-      "floorId": "floor-ground",
-      "start": {
-        "x": 12.5,
-        "y": 15
-      },
-      "end": {
-        "x": 12.5,
-        "y": 20
-      },
-      "thickness": 0.15,
-      "height": null,
-      "kind": "building",
-      "leftMaterialId": "mat-paint-white",
-      "rightMaterialId": "mat-paint-white"
-    },
-    {
-      "id": "sh-wall-17",
-      "floorId": "floor-ground",
-      "start": {
         "x": 0.2,
         "y": 0.2
       },
@@ -591,7 +591,7 @@
       "rightMaterialId": "mat-stone-limestone"
     },
     {
-      "id": "sh-wall-18",
+      "id": "sh-wall-4",
       "floorId": "floor-ground",
       "start": {
         "x": 19.8,
@@ -608,7 +608,7 @@
       "rightMaterialId": "mat-stone-limestone"
     },
     {
-      "id": "sh-wall-19",
+      "id": "sh-wall-3",
       "floorId": "floor-ground",
       "start": {
         "x": 19.8,
@@ -625,7 +625,7 @@
       "rightMaterialId": "mat-stone-limestone"
     },
     {
-      "id": "sh-wall-20",
+      "id": "sh-wall-2",
       "floorId": "floor-ground",
       "start": {
         "x": 0.2,
@@ -645,7 +645,7 @@
   "openings": [
     {
       "id": "sh-op-1",
-      "wallId": "ee1b7a9a-880b-4ee0-a7cc-bfc663374d03",
+      "wallId": "sh-wall-12",
       "type": "door",
       "offset": 2,
       "width": 1,
@@ -659,7 +659,7 @@
     },
     {
       "id": "sh-op-2",
-      "wallId": "sh-wall-1",
+      "wallId": "sh-wall-5",
       "type": "door",
       "offset": 3,
       "width": 1.4,
@@ -673,7 +673,7 @@
     },
     {
       "id": "sh-op-3",
-      "wallId": "191cdd9a-8ee2-4a98-ae3a-b5f2c06d1e4d",
+      "wallId": "sh-wall-10",
       "type": "door",
       "offset": 0.6999999999999993,
       "width": 0.9,
@@ -687,7 +687,7 @@
     },
     {
       "id": "sh-op-4",
-      "wallId": "230ffc91-c3ff-4aeb-8115-a635880a1f28",
+      "wallId": "sh-wall-15",
       "type": "door",
       "offset": 1.4000000000000004,
       "width": 0.9,
@@ -701,7 +701,7 @@
     },
     {
       "id": "sh-op-5",
-      "wallId": "sh-wall-7",
+      "wallId": "sh-wall-11",
       "type": "door",
       "offset": 2.5,
       "width": 0.85,
@@ -715,7 +715,7 @@
     },
     {
       "id": "sh-op-6",
-      "wallId": "sh-wall-8",
+      "wallId": "sh-wall-17",
       "type": "door",
       "offset": 2.5,
       "width": 0.8,
@@ -729,7 +729,7 @@
     },
     {
       "id": "sh-op-7",
-      "wallId": "811ed55f-a65b-482c-a159-cf238ace35d1",
+      "wallId": "sh-wall-26",
       "type": "door",
       "offset": 0.6999999999999993,
       "width": 0.85,
@@ -743,7 +743,7 @@
     },
     {
       "id": "sh-op-8",
-      "wallId": "ad494969-d203-4338-adb2-02946f872c1a",
+      "wallId": "sh-wall-31",
       "type": "door",
       "offset": 1.4000000000000004,
       "width": 0.85,
@@ -757,7 +757,7 @@
     },
     {
       "id": "sh-op-9",
-      "wallId": "sh-wall-15",
+      "wallId": "sh-wall-27",
       "type": "door",
       "offset": 2.5,
       "width": 0.85,
@@ -771,7 +771,7 @@
     },
     {
       "id": "sh-op-10",
-      "wallId": "sh-wall-16",
+      "wallId": "sh-wall-33",
       "type": "door",
       "offset": 2.5,
       "width": 0.8,
@@ -785,7 +785,7 @@
     },
     {
       "id": "sh-op-11",
-      "wallId": "sh-wall-9",
+      "wallId": "sh-wall-21",
       "type": "door",
       "offset": 3,
       "width": 1.2,
@@ -799,7 +799,7 @@
     },
     {
       "id": "sh-op-12",
-      "wallId": "sh-wall-19",
+      "wallId": "sh-wall-3",
       "type": "gate",
       "offset": 9.3,
       "width": 3,
@@ -813,7 +813,7 @@
     },
     {
       "id": "sh-op-13",
-      "wallId": "d5a032f4-e90d-4c9a-a092-eb1ebb3ce5ea",
+      "wallId": "sh-wall-13",
       "type": "window",
       "offset": 3,
       "width": 2,
@@ -827,7 +827,7 @@
     },
     {
       "id": "sh-op-14",
-      "wallId": "6844df00-f22a-4f66-a03f-9138bd555015",
+      "wallId": "sh-wall-6",
       "type": "window",
       "offset": 2.5,
       "width": 1.8,
@@ -841,7 +841,7 @@
     },
     {
       "id": "sh-op-15",
-      "wallId": "sh-wall-2",
+      "wallId": "sh-wall-19",
       "type": "window",
       "offset": 2.5,
       "width": 1.6,
@@ -855,7 +855,7 @@
     },
     {
       "id": "sh-op-16",
-      "wallId": "a28aaf2a-871b-4c67-b262-28c6908ee0df",
+      "wallId": "sh-wall-9",
       "type": "window",
       "offset": 2.25,
       "width": 1.5,
@@ -869,7 +869,7 @@
     },
     {
       "id": "sh-op-17",
-      "wallId": "sh-wall-4",
+      "wallId": "sh-wall-8",
       "type": "window",
       "offset": 2.5,
       "width": 1.4,
@@ -883,7 +883,7 @@
     },
     {
       "id": "sh-op-18",
-      "wallId": "sh-wall-3",
+      "wallId": "sh-wall-18",
       "type": "window",
       "offset": 1.75,
       "width": 0.9,
@@ -897,7 +897,7 @@
     },
     {
       "id": "sh-op-19",
-      "wallId": "d311d854-1e00-4f60-9196-b0255a440277",
+      "wallId": "sh-wall-20",
       "type": "window",
       "offset": 2.5,
       "width": 0.9,
@@ -911,7 +911,7 @@
     },
     {
       "id": "sh-op-20",
-      "wallId": "c07ee87f-3bba-4292-a428-ab72297fb430",
+      "wallId": "sh-wall-29",
       "type": "window",
       "offset": 3,
       "width": 1.6,
@@ -925,7 +925,7 @@
     },
     {
       "id": "sh-op-21",
-      "wallId": "c20dbf9e-8a26-433d-8e62-a486e611f995",
+      "wallId": "sh-wall-22",
       "type": "window",
       "offset": 2.5,
       "width": 1.6,
@@ -939,7 +939,7 @@
     },
     {
       "id": "sh-op-22",
-      "wallId": "sh-wall-10",
+      "wallId": "sh-wall-35",
       "type": "window",
       "offset": 2.5,
       "width": 1.4,
@@ -953,7 +953,7 @@
     },
     {
       "id": "sh-op-23",
-      "wallId": "ad3a4e10-7c80-4549-a4f5-a123ff3e96b7",
+      "wallId": "sh-wall-25",
       "type": "window",
       "offset": 2.25,
       "width": 1.4,
@@ -967,7 +967,7 @@
     },
     {
       "id": "sh-op-24",
-      "wallId": "38a37b9c-0623-432e-bd18-cd88b12bd76e",
+      "wallId": "sh-wall-28",
       "type": "window",
       "offset": 2,
       "width": 1.2,
@@ -981,7 +981,7 @@
     },
     {
       "id": "sh-op-25",
-      "wallId": "sh-wall-11",
+      "wallId": "sh-wall-34",
       "type": "window",
       "offset": 1.75,
       "width": 0.9,
@@ -995,7 +995,7 @@
     },
     {
       "id": "sh-op-26",
-      "wallId": "sh-wall-12",
+      "wallId": "sh-wall-24",
       "type": "window",
       "offset": 2.5,
       "width": 1.3,
@@ -1010,7 +1010,7 @@
   ],
   "rooms": [
     {
-      "id": "d2c9bff4-2fe4-47a8-adbc-3eec3b055617",
+      "id": "sh-room-floor-ground-living-room",
       "floorId": "floor-ground",
       "name": "Living Room",
       "anchor": {
@@ -1022,7 +1022,7 @@
       "ceilingHeight": null
     },
     {
-      "id": "8d202b0a-f8dc-4908-b67a-96837543997e",
+      "id": "sh-room-floor-ground-kitchen-dining",
       "floorId": "floor-ground",
       "name": "Kitchen & Dining",
       "anchor": {
@@ -1034,7 +1034,7 @@
       "ceilingHeight": null
     },
     {
-      "id": "57f492c8-dee4-431f-a099-f79b0b4560cb",
+      "id": "sh-room-floor-ground-ground-bath",
       "floorId": "floor-ground",
       "name": "Ground Bath",
       "anchor": {
@@ -1046,7 +1046,7 @@
       "ceilingHeight": null
     },
     {
-      "id": "661b225a-5cf9-4a1d-9b88-fdc6d7011aa4",
+      "id": "sh-room-floor-ground-entry-hall",
       "floorId": "floor-ground",
       "name": "Entry Hall",
       "anchor": {
@@ -1058,7 +1058,7 @@
       "ceilingHeight": null
     },
     {
-      "id": "5626c428-9dc8-4998-bbf8-5e14a6c077c0",
+      "id": "sh-room-floor-ground-study",
       "floorId": "floor-ground",
       "name": "Study",
       "anchor": {
@@ -1070,7 +1070,7 @@
       "ceilingHeight": null
     },
     {
-      "id": "8e9073cf-353f-446d-882d-80ce61865539",
+      "id": "sh-room-floor-upper-master-bedroom",
       "floorId": "floor-upper",
       "name": "Master Bedroom",
       "anchor": {
@@ -1082,7 +1082,7 @@
       "ceilingHeight": null
     },
     {
-      "id": "80352bcd-5d77-4237-9748-613f6635ca55",
+      "id": "sh-room-floor-upper-bedroom-2",
       "floorId": "floor-upper",
       "name": "Bedroom 2",
       "anchor": {
@@ -1094,7 +1094,7 @@
       "ceilingHeight": null
     },
     {
-      "id": "876d3ef3-5e77-49c4-b6b4-70401ab62b2d",
+      "id": "sh-room-floor-upper-upper-bath",
       "floorId": "floor-upper",
       "name": "Upper Bath",
       "anchor": {
@@ -1106,7 +1106,7 @@
       "ceilingHeight": null
     },
     {
-      "id": "48934f4f-e372-4c91-b49f-2f71e66cd2b8",
+      "id": "sh-room-floor-upper-upper-landing",
       "floorId": "floor-upper",
       "name": "Upper Landing",
       "anchor": {
@@ -1118,7 +1118,7 @@
       "ceilingHeight": null
     },
     {
-      "id": "8c985560-3e68-47e2-8486-9ac193bb9e8b",
+      "id": "sh-room-floor-upper-bedroom-3",
       "floorId": "floor-upper",
       "name": "Bedroom 3",
       "anchor": {
