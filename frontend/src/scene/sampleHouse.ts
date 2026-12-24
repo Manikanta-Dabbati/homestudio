@@ -428,5 +428,40 @@ export function createSampleHouseScene(): Scene {
     },
   );
 
+  // Wall graph reconciliation and room reconciliation use random UUIDs for
+  // generated IDs. Assign fixture-only stable IDs after geometry is complete
+  // so repeated exports do not produce repository diffs.
+  const stableWalls = [...scene.walls].sort((a, b) => {
+    const floorCompare = a.floorId.localeCompare(b.floorId);
+    if (floorCompare !== 0) return floorCompare;
+    const kindCompare = a.kind.localeCompare(b.kind);
+    if (kindCompare !== 0) return kindCompare;
+    const aStart = [Math.min(a.start.x, a.end.x), Math.min(a.start.y, a.end.y)];
+    const bStart = [Math.min(b.start.x, b.end.x), Math.min(b.start.y, b.end.y)];
+    return aStart[0] - bStart[0] || aStart[1] - bStart[1]
+      || a.start.x - b.start.x || a.start.y - b.start.y;
+  });
+  const wallIdMap = new Map<string, string>();
+  stableWalls.forEach((wall, index) => {
+    const stableId = `sh-wall-${index + 1}`;
+    wallIdMap.set(wall.id, stableId);
+  });
+  scene.walls = scene.walls.map((wall) => ({
+    ...wall,
+    id: wallIdMap.get(wall.id) ?? wall.id,
+  }));
+  scene.openings = scene.openings.map((opening) => ({
+    ...opening,
+    wallId: wallIdMap.get(opening.wallId) ?? opening.wallId,
+  }));
+
+  scene.rooms = scene.rooms.map((room) => {
+    const slug = room.name
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
+    return { ...room, id: `sh-room-${room.floorId}-${slug}` };
+  });
+
   return scene;
 }

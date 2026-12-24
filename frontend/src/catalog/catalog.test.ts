@@ -56,6 +56,7 @@ describe('parametric catalog, collisions, and sample house fixture', () => {
   it('validates the realistic two-story sample house fixture with zero errors and expected counts', () => {
     const sample = createSampleHouseScene();
     expect(validateSceneAll(sample)).toBeNull();
+    expect(createSampleHouseScene()).toEqual(sample);
 
     expect(sample.plot.width).toBe(20);
     expect(sample.plot.depth).toBe(30);
