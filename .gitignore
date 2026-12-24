@@ -1,0 +1,31 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+target/
+*.tsbuildinfo
+
+# Local environment & runtime data
+.env
+.env.local
+data/
+storage/
+*.h2.db
+*.mv.db
+*.trace.db
+
+# Test & coverage outputs
+coverage/
+playwright-report/
+test-results/
+blob-report/
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
