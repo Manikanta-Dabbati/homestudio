@@ -1,0 +1,2810 @@
+{
+  "schemaVersion": 1,
+  "id": "sample-two-story-house",
+  "name": "Sample: Two-Story Family House",
+  "units": "metric",
+  "currency": "USD",
+  "plot": {
+    "width": 20,
+    "depth": 30,
+    "northAngleDeg": 0,
+    "groundElevation": 0,
+    "terrainMaterialId": "mat-ground-grass",
+    "streetSide": "south"
+  },
+  "floors": [
+    {
+      "id": "floor-ground",
+      "name": "Ground Floor",
+      "index": 0,
+      "height": 3,
+      "slabThickness": 0.2
+    },
+    {
+      "id": "floor-upper",
+      "name": "First Floor",
+      "index": 1,
+      "height": 2.8,
+      "slabThickness": 0.2
+    }
+  ],
+  "walls": [
+    {
+      "id": "sh-wall-9",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 4,
+        "y": 10
+      },
+      "end": {
+        "x": 10,
+        "y": 10
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "c07ee87f-3bba-4292-a428-ab72297fb430",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 10,
+        "y": 10
+      },
+      "end": {
+        "x": 16,
+        "y": 10
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-10",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 16,
+        "y": 10
+      },
+      "end": {
+        "x": 16,
+        "y": 15
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "afdf0304-44e3-4e08-adf0-d31ee9d762b8",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 16,
+        "y": 15
+      },
+      "end": {
+        "x": 16,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-11",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 16,
+        "y": 20
+      },
+      "end": {
+        "x": 12.5,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "38a37b9c-0623-432e-bd18-cd88b12bd76e",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 12.5,
+        "y": 20
+      },
+      "end": {
+        "x": 8.5,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "ad3a4e10-7c80-4549-a4f5-a123ff3e96b7",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 8.5,
+        "y": 20
+      },
+      "end": {
+        "x": 4,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-12",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 4,
+        "y": 20
+      },
+      "end": {
+        "x": 4,
+        "y": 15
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "c20dbf9e-8a26-433d-8e62-a486e611f995",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 4,
+        "y": 15
+      },
+      "end": {
+        "x": 4,
+        "y": 10
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-13",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 4,
+        "y": 15
+      },
+      "end": {
+        "x": 8.5,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "811ed55f-a65b-482c-a159-cf238ace35d1",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 8.5,
+        "y": 15
+      },
+      "end": {
+        "x": 10,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "ad494969-d203-4338-adb2-02946f872c1a",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 10,
+        "y": 15
+      },
+      "end": {
+        "x": 12.5,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "7b48130d-62a7-45ab-a0c5-17af53ddc9b0",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 12.5,
+        "y": 15
+      },
+      "end": {
+        "x": 16,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-14",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 10,
+        "y": 10
+      },
+      "end": {
+        "x": 10,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-15",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 8.5,
+        "y": 15
+      },
+      "end": {
+        "x": 8.5,
+        "y": 20
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-16",
+      "floorId": "floor-upper",
+      "start": {
+        "x": 12.5,
+        "y": 15
+      },
+      "end": {
+        "x": 12.5,
+        "y": 20
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-1",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 4,
+        "y": 10
+      },
+      "end": {
+        "x": 10,
+        "y": 10
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "d5a032f4-e90d-4c9a-a092-eb1ebb3ce5ea",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 10,
+        "y": 10
+      },
+      "end": {
+        "x": 16,
+        "y": 10
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-2",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 16,
+        "y": 10
+      },
+      "end": {
+        "x": 16,
+        "y": 15
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "d311d854-1e00-4f60-9196-b0255a440277",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 16,
+        "y": 15
+      },
+      "end": {
+        "x": 16,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-3",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 16,
+        "y": 20
+      },
+      "end": {
+        "x": 12.5,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "ee1b7a9a-880b-4ee0-a7cc-bfc663374d03",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 12.5,
+        "y": 20
+      },
+      "end": {
+        "x": 8.5,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "a28aaf2a-871b-4c67-b262-28c6908ee0df",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 8.5,
+        "y": 20
+      },
+      "end": {
+        "x": 4,
+        "y": 20
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-4",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 4,
+        "y": 20
+      },
+      "end": {
+        "x": 4,
+        "y": 15
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "6844df00-f22a-4f66-a03f-9138bd555015",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 4,
+        "y": 15
+      },
+      "end": {
+        "x": 4,
+        "y": 10
+      },
+      "thickness": 0.2,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-facade-stucco",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-5",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 4,
+        "y": 15
+      },
+      "end": {
+        "x": 8.5,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "191cdd9a-8ee2-4a98-ae3a-b5f2c06d1e4d",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 8.5,
+        "y": 15
+      },
+      "end": {
+        "x": 10,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "230ffc91-c3ff-4aeb-8115-a635880a1f28",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 10,
+        "y": 15
+      },
+      "end": {
+        "x": 12.5,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "4f833019-9347-4e9a-8231-4933822b82ae",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 12.5,
+        "y": 15
+      },
+      "end": {
+        "x": 16,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-6",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 10,
+        "y": 10
+      },
+      "end": {
+        "x": 10,
+        "y": 15
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-7",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 8.5,
+        "y": 15
+      },
+      "end": {
+        "x": 8.5,
+        "y": 20
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-8",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 12.5,
+        "y": 15
+      },
+      "end": {
+        "x": 12.5,
+        "y": 20
+      },
+      "thickness": 0.15,
+      "height": null,
+      "kind": "building",
+      "leftMaterialId": "mat-paint-white",
+      "rightMaterialId": "mat-paint-white"
+    },
+    {
+      "id": "sh-wall-17",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 0.2,
+        "y": 0.2
+      },
+      "end": {
+        "x": 19.8,
+        "y": 0.2
+      },
+      "thickness": 0.2,
+      "height": 1.8,
+      "kind": "boundary",
+      "leftMaterialId": "mat-stone-limestone",
+      "rightMaterialId": "mat-stone-limestone"
+    },
+    {
+      "id": "sh-wall-18",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 19.8,
+        "y": 0.2
+      },
+      "end": {
+        "x": 19.8,
+        "y": 29.8
+      },
+      "thickness": 0.2,
+      "height": 1.8,
+      "kind": "boundary",
+      "leftMaterialId": "mat-stone-limestone",
+      "rightMaterialId": "mat-stone-limestone"
+    },
+    {
+      "id": "sh-wall-19",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 19.8,
+        "y": 29.8
+      },
+      "end": {
+        "x": 0.2,
+        "y": 29.8
+      },
+      "thickness": 0.2,
+      "height": 1.6,
+      "kind": "boundary",
+      "leftMaterialId": "mat-stone-limestone",
+      "rightMaterialId": "mat-stone-limestone"
+    },
+    {
+      "id": "sh-wall-20",
+      "floorId": "floor-ground",
+      "start": {
+        "x": 0.2,
+        "y": 29.8
+      },
+      "end": {
+        "x": 0.2,
+        "y": 0.2
+      },
+      "thickness": 0.2,
+      "height": 1.8,
+      "kind": "boundary",
+      "leftMaterialId": "mat-stone-limestone",
+      "rightMaterialId": "mat-stone-limestone"
+    }
+  ],
+  "openings": [
+    {
+      "id": "sh-op-1",
+      "wallId": "ee1b7a9a-880b-4ee0-a7cc-bfc663374d03",
+      "type": "door",
+      "offset": 2,
+      "width": 1,
+      "height": 2.15,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-2",
+      "wallId": "sh-wall-1",
+      "type": "door",
+      "offset": 3,
+      "width": 1.4,
+      "height": 2.15,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-3",
+      "wallId": "191cdd9a-8ee2-4a98-ae3a-b5f2c06d1e4d",
+      "type": "door",
+      "offset": 0.6999999999999993,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-4",
+      "wallId": "230ffc91-c3ff-4aeb-8115-a635880a1f28",
+      "type": "door",
+      "offset": 1.4000000000000004,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-5",
+      "wallId": "sh-wall-7",
+      "type": "door",
+      "offset": 2.5,
+      "width": 0.85,
+      "height": 2.1,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-6",
+      "wallId": "sh-wall-8",
+      "type": "door",
+      "offset": 2.5,
+      "width": 0.8,
+      "height": 2.1,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-7",
+      "wallId": "811ed55f-a65b-482c-a159-cf238ace35d1",
+      "type": "door",
+      "offset": 0.6999999999999993,
+      "width": 0.85,
+      "height": 2.05,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-8",
+      "wallId": "ad494969-d203-4338-adb2-02946f872c1a",
+      "type": "door",
+      "offset": 1.4000000000000004,
+      "width": 0.85,
+      "height": 2.05,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-9",
+      "wallId": "sh-wall-15",
+      "type": "door",
+      "offset": 2.5,
+      "width": 0.85,
+      "height": 2.05,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-10",
+      "wallId": "sh-wall-16",
+      "type": "door",
+      "offset": 2.5,
+      "width": 0.8,
+      "height": 2.05,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-11",
+      "wallId": "sh-wall-9",
+      "type": "door",
+      "offset": 3,
+      "width": 1.2,
+      "height": 2.05,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "flush",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-12",
+      "wallId": "sh-wall-19",
+      "type": "gate",
+      "offset": 9.3,
+      "width": 3,
+      "height": 1.5,
+      "sill": 0,
+      "swing": "left",
+      "openSide": "right",
+      "style": "slatted",
+      "frameMaterialId": "mat-wood-walnut",
+      "panelMaterialId": "mat-wood-oak"
+    },
+    {
+      "id": "sh-op-13",
+      "wallId": "d5a032f4-e90d-4c9a-a092-eb1ebb3ce5ea",
+      "type": "window",
+      "offset": 3,
+      "width": 2,
+      "height": 1.3,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-14",
+      "wallId": "6844df00-f22a-4f66-a03f-9138bd555015",
+      "type": "window",
+      "offset": 2.5,
+      "width": 1.8,
+      "height": 1.3,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-15",
+      "wallId": "sh-wall-2",
+      "type": "window",
+      "offset": 2.5,
+      "width": 1.6,
+      "height": 1.3,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-16",
+      "wallId": "a28aaf2a-871b-4c67-b262-28c6908ee0df",
+      "type": "window",
+      "offset": 2.25,
+      "width": 1.5,
+      "height": 1.3,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-17",
+      "wallId": "sh-wall-4",
+      "type": "window",
+      "offset": 2.5,
+      "width": 1.4,
+      "height": 1.3,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-18",
+      "wallId": "sh-wall-3",
+      "type": "window",
+      "offset": 1.75,
+      "width": 0.9,
+      "height": 0.9,
+      "sill": 1.2,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-19",
+      "wallId": "d311d854-1e00-4f60-9196-b0255a440277",
+      "type": "window",
+      "offset": 2.5,
+      "width": 0.9,
+      "height": 0.9,
+      "sill": 1.2,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-20",
+      "wallId": "c07ee87f-3bba-4292-a428-ab72297fb430",
+      "type": "window",
+      "offset": 3,
+      "width": 1.6,
+      "height": 1.2,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-21",
+      "wallId": "c20dbf9e-8a26-433d-8e62-a486e611f995",
+      "type": "window",
+      "offset": 2.5,
+      "width": 1.6,
+      "height": 1.2,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-22",
+      "wallId": "sh-wall-10",
+      "type": "window",
+      "offset": 2.5,
+      "width": 1.4,
+      "height": 1.2,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-23",
+      "wallId": "ad3a4e10-7c80-4549-a4f5-a123ff3e96b7",
+      "type": "window",
+      "offset": 2.25,
+      "width": 1.4,
+      "height": 1.2,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-24",
+      "wallId": "38a37b9c-0623-432e-bd18-cd88b12bd76e",
+      "type": "window",
+      "offset": 2,
+      "width": 1.2,
+      "height": 1.2,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-25",
+      "wallId": "sh-wall-11",
+      "type": "window",
+      "offset": 1.75,
+      "width": 0.9,
+      "height": 0.9,
+      "sill": 1.15,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    },
+    {
+      "id": "sh-op-26",
+      "wallId": "sh-wall-12",
+      "type": "window",
+      "offset": 2.5,
+      "width": 1.3,
+      "height": 1.2,
+      "sill": 0.9,
+      "swing": "left",
+      "openSide": "right",
+      "style": "double-casement",
+      "frameMaterialId": "mat-metal-black",
+      "panelMaterialId": "mat-glass-clear"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "d2c9bff4-2fe4-47a8-adbc-3eec3b055617",
+      "floorId": "floor-ground",
+      "name": "Living Room",
+      "anchor": {
+        "x": 7.012499999999999,
+        "y": 12.5125
+      },
+      "floorMaterialId": "mat-wood-oak",
+      "ceilingMaterialId": "mat-paint-white",
+      "ceilingHeight": null
+    },
+    {
+      "id": "8d202b0a-f8dc-4908-b67a-96837543997e",
+      "floorId": "floor-ground",
+      "name": "Kitchen & Dining",
+      "anchor": {
+        "x": 12.9875,
+        "y": 12.5125
+      },
+      "floorMaterialId": "mat-tile-ceramic",
+      "ceilingMaterialId": "mat-paint-white",
+      "ceilingHeight": null
+    },
+    {
+      "id": "57f492c8-dee4-431f-a099-f79b0b4560cb",
+      "floorId": "floor-ground",
+      "name": "Ground Bath",
+      "anchor": {
+        "x": 14.23750000000001,
+        "y": 17.4875
+      },
+      "floorMaterialId": "mat-tile-slate",
+      "ceilingMaterialId": "mat-paint-white",
+      "ceilingHeight": null
+    },
+    {
+      "id": "661b225a-5cf9-4a1d-9b88-fdc6d7011aa4",
+      "floorId": "floor-ground",
+      "name": "Entry Hall",
+      "anchor": {
+        "x": 10.500000000000004,
+        "y": 17.487500000000004
+      },
+      "floorMaterialId": "mat-stone-limestone",
+      "ceilingMaterialId": "mat-paint-white",
+      "ceilingHeight": null
+    },
+    {
+      "id": "5626c428-9dc8-4998-bbf8-5e14a6c077c0",
+      "floorId": "floor-ground",
+      "name": "Study",
+      "anchor": {
+        "x": 6.262500000000001,
+        "y": 17.487500000000004
+      },
+      "floorMaterialId": "mat-wood-oak",
+      "ceilingMaterialId": "mat-paint-white",
+      "ceilingHeight": null
+    },
+    {
+      "id": "8e9073cf-353f-446d-882d-80ce61865539",
+      "floorId": "floor-upper",
+      "name": "Master Bedroom",
+      "anchor": {
+        "x": 7.012499999999999,
+        "y": 12.5125
+      },
+      "floorMaterialId": "mat-wood-birch",
+      "ceilingMaterialId": "mat-paint-white",
+      "ceilingHeight": null
+    },
+    {
+      "id": "80352bcd-5d77-4237-9748-613f6635ca55",
+      "floorId": "floor-upper",
+      "name": "Bedroom 2",
+      "anchor": {
+        "x": 12.9875,
+        "y": 12.5125
+      },
+      "floorMaterialId": "mat-wood-birch",
+      "ceilingMaterialId": "mat-paint-white",
+      "ceilingHeight": null
+    },
+    {
+      "id": "876d3ef3-5e77-49c4-b6b4-70401ab62b2d",
+      "floorId": "floor-upper",
+      "name": "Upper Bath",
+      "anchor": {
+        "x": 14.23750000000001,
+        "y": 17.4875
+      },
+      "floorMaterialId": "mat-tile-ceramic",
+      "ceilingMaterialId": "mat-paint-white",
+      "ceilingHeight": null
+    },
+    {
+      "id": "48934f4f-e372-4c91-b49f-2f71e66cd2b8",
+      "floorId": "floor-upper",
+      "name": "Upper Landing",
+      "anchor": {
+        "x": 10.500000000000004,
+        "y": 17.487500000000004
+      },
+      "floorMaterialId": "mat-wood-oak",
+      "ceilingMaterialId": "mat-paint-white",
+      "ceilingHeight": null
+    },
+    {
+      "id": "8c985560-3e68-47e2-8486-9ac193bb9e8b",
+      "floorId": "floor-upper",
+      "name": "Bedroom 3",
+      "anchor": {
+        "x": 6.262500000000001,
+        "y": 17.487500000000004
+      },
+      "floorMaterialId": "mat-wood-birch",
+      "ceilingMaterialId": "mat-paint-white",
+      "ceilingHeight": null
+    }
+  ],
+  "slabs": [
+    {
+      "id": "sh-balcony-north",
+      "floorId": "floor-upper",
+      "kind": "balcony",
+      "polygon": [
+        {
+          "x": 4.2,
+          "y": 7.8
+        },
+        {
+          "x": 9.8,
+          "y": 7.8
+        },
+        {
+          "x": 9.8,
+          "y": 10
+        },
+        {
+          "x": 4.2,
+          "y": 10
+        }
+      ],
+      "thickness": 0.2,
+      "materialId": "mat-tile-terracotta",
+      "railing": {
+        "height": 1.05,
+        "materialId": "mat-metal-black"
+      }
+    }
+  ],
+  "roofs": [
+    {
+      "id": "sh-roof-main",
+      "floorId": "floor-upper",
+      "type": "gable",
+      "pitchDeg": 28,
+      "overhang": 0.5,
+      "thickness": 0.2,
+      "ridgeAxis": "x",
+      "footprint": {
+        "mode": "auto"
+      },
+      "materialId": "mat-roof-slate"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "sh-stair-main",
+      "floorId": "floor-ground",
+      "toFloorId": "floor-upper",
+      "position": {
+        "x": 10.5,
+        "y": 17.3
+      },
+      "rotationDeg": 180,
+      "width": 1,
+      "length": 3.4,
+      "materialId": "mat-wood-oak"
+    }
+  ],
+  "objects": [
+    {
+      "id": "sh-obj-1",
+      "floorId": "floor-ground",
+      "catalogId": "area-rug",
+      "name": "Woven Area Rug",
+      "position": {
+        "x": 6.8,
+        "y": 12.6
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 2.6,
+        "depth": 1.8,
+        "height": 0.02
+      },
+      "materialSlots": {
+        "fabric": "mat-fabric-linen"
+      }
+    },
+    {
+      "id": "sh-obj-2",
+      "floorId": "floor-ground",
+      "catalogId": "sofa-3seat",
+      "name": "3-Seat Sofa",
+      "position": {
+        "x": 6.8,
+        "y": 13.6
+      },
+      "elevation": 0,
+      "rotationDeg": 180,
+      "size": {
+        "width": 2.2,
+        "depth": 0.92,
+        "height": 0.82
+      },
+      "materialSlots": {
+        "upholstery": "mat-fabric-linen",
+        "legs": "mat-wood-walnut"
+      }
+    },
+    {
+      "id": "sh-obj-3",
+      "floorId": "floor-ground",
+      "catalogId": "coffee-table",
+      "name": "Coffee Table",
+      "position": {
+        "x": 6.8,
+        "y": 12.4
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1.2,
+        "depth": 0.65,
+        "height": 0.42
+      },
+      "materialSlots": {
+        "top": "mat-wood-oak",
+        "frame": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-4",
+      "floorId": "floor-ground",
+      "catalogId": "armchair",
+      "name": "Accent Armchair",
+      "position": {
+        "x": 5.1,
+        "y": 12.5
+      },
+      "elevation": 0,
+      "rotationDeg": 90,
+      "size": {
+        "width": 0.86,
+        "depth": 0.84,
+        "height": 0.82
+      },
+      "materialSlots": {
+        "upholstery": "mat-fabric-terracotta",
+        "legs": "mat-wood-oak"
+      }
+    },
+    {
+      "id": "sh-obj-5",
+      "floorId": "floor-ground",
+      "catalogId": "tv-console",
+      "name": "Media Console & TV",
+      "position": {
+        "x": 6.8,
+        "y": 10.6
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1.8,
+        "depth": 0.45,
+        "height": 1.25
+      },
+      "materialSlots": {
+        "cabinet": "mat-wood-walnut",
+        "screen": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-6",
+      "floorId": "floor-ground",
+      "catalogId": "floor-lamp",
+      "name": "Standing Floor Lamp",
+      "position": {
+        "x": 8.5,
+        "y": 13.7
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.42,
+        "depth": 0.42,
+        "height": 1.65
+      },
+      "materialSlots": {
+        "stand": "mat-metal-brass",
+        "shade": "mat-fabric-linen"
+      }
+    },
+    {
+      "id": "sh-obj-7",
+      "floorId": "floor-ground",
+      "catalogId": "kitchen-base-cabinet",
+      "name": "Kitchen Counter Run",
+      "position": {
+        "x": 14.8,
+        "y": 10.6
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1.8,
+        "depth": 0.62,
+        "height": 0.9
+      },
+      "materialSlots": {
+        "cabinet": "mat-paint-warm-grey",
+        "counter": "mat-stone-marble"
+      }
+    },
+    {
+      "id": "sh-obj-8",
+      "floorId": "floor-ground",
+      "catalogId": "kitchen-sink",
+      "name": "Kitchen Sink Unit",
+      "position": {
+        "x": 13,
+        "y": 10.6
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.9,
+        "depth": 0.62,
+        "height": 0.9
+      },
+      "materialSlots": {
+        "cabinet": "mat-paint-warm-grey",
+        "counter": "mat-stone-marble",
+        "metal": "mat-metal-steel"
+      }
+    },
+    {
+      "id": "sh-obj-9",
+      "floorId": "floor-ground",
+      "catalogId": "stove-range",
+      "name": "Cooktop & Oven Range",
+      "position": {
+        "x": 11.4,
+        "y": 10.6
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.78,
+        "depth": 0.65,
+        "height": 0.92
+      },
+      "materialSlots": {
+        "body": "mat-metal-steel",
+        "top": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-10",
+      "floorId": "floor-ground",
+      "catalogId": "refrigerator",
+      "name": "French-Door Fridge",
+      "position": {
+        "x": 15.3,
+        "y": 11.9
+      },
+      "elevation": 0,
+      "rotationDeg": 270,
+      "size": {
+        "width": 0.9,
+        "depth": 0.74,
+        "height": 1.85
+      },
+      "materialSlots": {
+        "body": "mat-metal-steel",
+        "handle": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-11",
+      "floorId": "floor-ground",
+      "catalogId": "dining-table-6",
+      "name": "6-Seat Dining Table",
+      "position": {
+        "x": 12.5,
+        "y": 13.2
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1.8,
+        "depth": 0.95,
+        "height": 0.76
+      },
+      "materialSlots": {
+        "top": "mat-wood-oak",
+        "legs": "mat-wood-walnut"
+      }
+    },
+    {
+      "id": "sh-obj-12",
+      "floorId": "floor-ground",
+      "catalogId": "dining-chair",
+      "name": "Dining Chair",
+      "position": {
+        "x": 12.5,
+        "y": 12.4
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.48,
+        "depth": 0.5,
+        "height": 0.84
+      },
+      "materialSlots": {
+        "seat": "mat-fabric-linen",
+        "frame": "mat-wood-oak"
+      }
+    },
+    {
+      "id": "sh-obj-13",
+      "floorId": "floor-ground",
+      "catalogId": "dining-chair",
+      "name": "Dining Chair",
+      "position": {
+        "x": 12.5,
+        "y": 14
+      },
+      "elevation": 0,
+      "rotationDeg": 180,
+      "size": {
+        "width": 0.48,
+        "depth": 0.5,
+        "height": 0.84
+      },
+      "materialSlots": {
+        "seat": "mat-fabric-linen",
+        "frame": "mat-wood-oak"
+      }
+    },
+    {
+      "id": "sh-obj-14",
+      "floorId": "floor-ground",
+      "catalogId": "office-desk",
+      "name": "Study / Office Desk",
+      "position": {
+        "x": 5.8,
+        "y": 16.2
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1.45,
+        "depth": 0.72,
+        "height": 0.75
+      },
+      "materialSlots": {
+        "top": "mat-wood-birch",
+        "legs": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-15",
+      "floorId": "floor-ground",
+      "catalogId": "office-chair",
+      "name": "Ergonomic Office Chair",
+      "position": {
+        "x": 5.8,
+        "y": 17.1
+      },
+      "elevation": 0,
+      "rotationDeg": 180,
+      "size": {
+        "width": 0.62,
+        "depth": 0.62,
+        "height": 0.98
+      },
+      "materialSlots": {
+        "seat": "mat-fabric-charcoal",
+        "base": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-16",
+      "floorId": "floor-ground",
+      "catalogId": "bookshelf",
+      "name": "Bookshelf Unit",
+      "position": {
+        "x": 4.6,
+        "y": 18.8
+      },
+      "elevation": 0,
+      "rotationDeg": 90,
+      "size": {
+        "width": 1,
+        "depth": 0.35,
+        "height": 1.95
+      },
+      "materialSlots": {
+        "wood": "mat-wood-oak"
+      }
+    },
+    {
+      "id": "sh-obj-17",
+      "floorId": "floor-ground",
+      "catalogId": "potted-plant",
+      "name": "Indoor Fiddle Plant",
+      "position": {
+        "x": 9.1,
+        "y": 19.2
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.5,
+        "depth": 0.5,
+        "height": 1.35
+      },
+      "materialSlots": {
+        "pot": "mat-tile-terracotta",
+        "foliage": "mat-foliage-green"
+      }
+    },
+    {
+      "id": "sh-obj-18",
+      "floorId": "floor-ground",
+      "catalogId": "pendant-light",
+      "name": "Ceiling Pendant Light",
+      "position": {
+        "x": 10.5,
+        "y": 19
+      },
+      "elevation": 2.2,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.38,
+        "depth": 0.38,
+        "height": 0.65
+      },
+      "materialSlots": {
+        "cord": "mat-metal-black",
+        "shade": "mat-metal-brass"
+      }
+    },
+    {
+      "id": "sh-obj-19",
+      "floorId": "floor-ground",
+      "catalogId": "vanity-sink",
+      "name": "Bathroom Vanity",
+      "position": {
+        "x": 14.2,
+        "y": 15.6
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1,
+        "depth": 0.52,
+        "height": 0.85
+      },
+      "materialSlots": {
+        "cabinet": "mat-wood-oak",
+        "top": "mat-paint-white",
+        "faucet": "mat-metal-brass"
+      }
+    },
+    {
+      "id": "sh-obj-20",
+      "floorId": "floor-ground",
+      "catalogId": "toilet",
+      "name": "Modern Toilet",
+      "position": {
+        "x": 15.3,
+        "y": 18.8
+      },
+      "elevation": 0,
+      "rotationDeg": 270,
+      "size": {
+        "width": 0.4,
+        "depth": 0.68,
+        "height": 0.78
+      },
+      "materialSlots": {
+        "ceramic": "mat-paint-white"
+      }
+    },
+    {
+      "id": "sh-obj-21",
+      "floorId": "floor-ground",
+      "catalogId": "walk-in-shower",
+      "name": "Glass Walk-In Shower",
+      "position": {
+        "x": 13.5,
+        "y": 18.9
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1.1,
+        "depth": 1,
+        "height": 2.1
+      },
+      "materialSlots": {
+        "tray": "mat-tile-ceramic",
+        "glass": "mat-glass-clear",
+        "frame": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-22",
+      "floorId": "floor-upper",
+      "catalogId": "bed-king",
+      "name": "King Bed",
+      "position": {
+        "x": 6.6,
+        "y": 12.4
+      },
+      "elevation": 0,
+      "rotationDeg": 90,
+      "size": {
+        "width": 2,
+        "depth": 2.15,
+        "height": 1.15
+      },
+      "materialSlots": {
+        "frame": "mat-wood-walnut",
+        "bedding": "mat-fabric-navy",
+        "pillow": "mat-paint-white"
+      }
+    },
+    {
+      "id": "sh-obj-23",
+      "floorId": "floor-upper",
+      "catalogId": "nightstand",
+      "name": "Nightstand",
+      "position": {
+        "x": 5.2,
+        "y": 11
+      },
+      "elevation": 0,
+      "rotationDeg": 90,
+      "size": {
+        "width": 0.5,
+        "depth": 0.42,
+        "height": 0.55
+      },
+      "materialSlots": {
+        "body": "mat-wood-oak",
+        "handle": "mat-metal-brass"
+      }
+    },
+    {
+      "id": "sh-obj-24",
+      "floorId": "floor-upper",
+      "catalogId": "nightstand",
+      "name": "Nightstand",
+      "position": {
+        "x": 5.2,
+        "y": 13.8
+      },
+      "elevation": 0,
+      "rotationDeg": 90,
+      "size": {
+        "width": 0.5,
+        "depth": 0.42,
+        "height": 0.55
+      },
+      "materialSlots": {
+        "body": "mat-wood-oak",
+        "handle": "mat-metal-brass"
+      }
+    },
+    {
+      "id": "sh-obj-25",
+      "floorId": "floor-upper",
+      "catalogId": "wardrobe",
+      "name": "Double Wardrobe",
+      "position": {
+        "x": 8.9,
+        "y": 10.7
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1.4,
+        "depth": 0.6,
+        "height": 2.15
+      },
+      "materialSlots": {
+        "body": "mat-wood-birch",
+        "handle": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-26",
+      "floorId": "floor-upper",
+      "catalogId": "bed-queen",
+      "name": "Queen Bed",
+      "position": {
+        "x": 13.2,
+        "y": 12.2
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1.65,
+        "depth": 2.1,
+        "height": 1.1
+      },
+      "materialSlots": {
+        "frame": "mat-wood-oak",
+        "bedding": "mat-fabric-linen",
+        "pillow": "mat-paint-white"
+      }
+    },
+    {
+      "id": "sh-obj-27",
+      "floorId": "floor-upper",
+      "catalogId": "dresser",
+      "name": "Chest of Drawers",
+      "position": {
+        "x": 15.3,
+        "y": 13.5
+      },
+      "elevation": 0,
+      "rotationDeg": 270,
+      "size": {
+        "width": 1.1,
+        "depth": 0.48,
+        "height": 0.88
+      },
+      "materialSlots": {
+        "body": "mat-wood-oak",
+        "handle": "mat-metal-brass"
+      }
+    },
+    {
+      "id": "sh-obj-28",
+      "floorId": "floor-upper",
+      "catalogId": "bed-single",
+      "name": "Single Bed",
+      "position": {
+        "x": 5.4,
+        "y": 17.2
+      },
+      "elevation": 0,
+      "rotationDeg": 90,
+      "size": {
+        "width": 1.05,
+        "depth": 2,
+        "height": 0.95
+      },
+      "materialSlots": {
+        "frame": "mat-wood-birch",
+        "bedding": "mat-paint-sage",
+        "pillow": "mat-paint-white"
+      }
+    },
+    {
+      "id": "sh-obj-29",
+      "floorId": "floor-upper",
+      "catalogId": "office-desk",
+      "name": "Study / Office Desk",
+      "position": {
+        "x": 7.2,
+        "y": 19.2
+      },
+      "elevation": 0,
+      "rotationDeg": 180,
+      "size": {
+        "width": 1.45,
+        "depth": 0.72,
+        "height": 0.75
+      },
+      "materialSlots": {
+        "top": "mat-wood-birch",
+        "legs": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-30",
+      "floorId": "floor-upper",
+      "catalogId": "accent-ottoman",
+      "name": "Round Ottoman",
+      "position": {
+        "x": 10.5,
+        "y": 19.2
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.62,
+        "depth": 0.62,
+        "height": 0.42
+      },
+      "materialSlots": {
+        "fabric": "mat-fabric-navy"
+      }
+    },
+    {
+      "id": "sh-obj-31",
+      "floorId": "floor-upper",
+      "catalogId": "bathtub",
+      "name": "Freestanding Bathtub",
+      "position": {
+        "x": 14.6,
+        "y": 15.7
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1.7,
+        "depth": 0.8,
+        "height": 0.6
+      },
+      "materialSlots": {
+        "tub": "mat-paint-white",
+        "faucet": "mat-metal-steel"
+      }
+    },
+    {
+      "id": "sh-obj-32",
+      "floorId": "floor-upper",
+      "catalogId": "vanity-sink",
+      "name": "Bathroom Vanity",
+      "position": {
+        "x": 14,
+        "y": 19.3
+      },
+      "elevation": 0,
+      "rotationDeg": 180,
+      "size": {
+        "width": 1,
+        "depth": 0.52,
+        "height": 0.85
+      },
+      "materialSlots": {
+        "cabinet": "mat-wood-oak",
+        "top": "mat-paint-white",
+        "faucet": "mat-metal-brass"
+      }
+    },
+    {
+      "id": "sh-obj-33",
+      "floorId": "floor-upper",
+      "catalogId": "toilet",
+      "name": "Modern Toilet",
+      "position": {
+        "x": 15.4,
+        "y": 18
+      },
+      "elevation": 0,
+      "rotationDeg": 270,
+      "size": {
+        "width": 0.4,
+        "depth": 0.68,
+        "height": 0.78
+      },
+      "materialSlots": {
+        "ceramic": "mat-paint-white"
+      }
+    },
+    {
+      "id": "sh-obj-34",
+      "floorId": "floor-ground",
+      "catalogId": "outdoor-table",
+      "name": "Patio Dining Table",
+      "position": {
+        "x": 11.5,
+        "y": 7.5
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1.6,
+        "depth": 0.9,
+        "height": 0.74
+      },
+      "materialSlots": {
+        "top": "mat-facade-cedar",
+        "legs": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-35",
+      "floorId": "floor-ground",
+      "catalogId": "outdoor-chair",
+      "name": "Patio Chair",
+      "position": {
+        "x": 11.5,
+        "y": 6.7
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.56,
+        "depth": 0.58,
+        "height": 0.82
+      },
+      "materialSlots": {
+        "seat": "mat-facade-cedar",
+        "frame": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-36",
+      "floorId": "floor-ground",
+      "catalogId": "outdoor-chair",
+      "name": "Patio Chair",
+      "position": {
+        "x": 11.5,
+        "y": 8.3
+      },
+      "elevation": 0,
+      "rotationDeg": 180,
+      "size": {
+        "width": 0.56,
+        "depth": 0.58,
+        "height": 0.82
+      },
+      "materialSlots": {
+        "seat": "mat-facade-cedar",
+        "frame": "mat-metal-black"
+      }
+    },
+    {
+      "id": "sh-obj-37",
+      "floorId": "floor-ground",
+      "catalogId": "patio-umbrella",
+      "name": "Patio Shade Umbrella",
+      "position": {
+        "x": 7.2,
+        "y": 7.2
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 2.5,
+        "depth": 2.5,
+        "height": 2.45
+      },
+      "materialSlots": {
+        "pole": "mat-metal-black",
+        "canopy": "mat-fabric-linen"
+      }
+    },
+    {
+      "id": "sh-obj-38",
+      "floorId": "floor-ground",
+      "catalogId": "pool-lounger",
+      "name": "Sun Lounger",
+      "position": {
+        "x": 6.2,
+        "y": 7.5
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.72,
+        "depth": 1.95,
+        "height": 0.65
+      },
+      "materialSlots": {
+        "frame": "mat-facade-cedar",
+        "cushion": "mat-fabric-linen"
+      }
+    },
+    {
+      "id": "sh-obj-39",
+      "floorId": "floor-ground",
+      "catalogId": "tree-deciduous",
+      "name": "Deciduous Shade Tree",
+      "position": {
+        "x": 2.4,
+        "y": 4
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 2.8,
+        "depth": 2.8,
+        "height": 4.8
+      },
+      "materialSlots": {
+        "trunk": "mat-wood-walnut",
+        "canopy": "mat-foliage-green"
+      }
+    },
+    {
+      "id": "sh-obj-40",
+      "floorId": "floor-ground",
+      "catalogId": "tree-deciduous",
+      "name": "Deciduous Shade Tree",
+      "position": {
+        "x": 17.8,
+        "y": 5.5
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 2.8,
+        "depth": 2.8,
+        "height": 4.8
+      },
+      "materialSlots": {
+        "trunk": "mat-wood-walnut",
+        "canopy": "mat-foliage-green"
+      }
+    },
+    {
+      "id": "sh-obj-41",
+      "floorId": "floor-ground",
+      "catalogId": "tree-conifer",
+      "name": "Evergreen Pine Tree",
+      "position": {
+        "x": 2.2,
+        "y": 26.5
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 2,
+        "depth": 2,
+        "height": 5.2
+      },
+      "materialSlots": {
+        "trunk": "mat-wood-walnut",
+        "needles": "mat-foliage-pine"
+      }
+    },
+    {
+      "id": "sh-obj-42",
+      "floorId": "floor-ground",
+      "catalogId": "tree-conifer",
+      "name": "Evergreen Pine Tree",
+      "position": {
+        "x": 18,
+        "y": 25
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 2,
+        "depth": 2,
+        "height": 5.2
+      },
+      "materialSlots": {
+        "trunk": "mat-wood-walnut",
+        "needles": "mat-foliage-pine"
+      }
+    },
+    {
+      "id": "sh-obj-43",
+      "floorId": "floor-ground",
+      "catalogId": "garden-shrub",
+      "name": "Garden Shrub",
+      "position": {
+        "x": 3,
+        "y": 22.8
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1,
+        "depth": 1,
+        "height": 0.85
+      },
+      "materialSlots": {
+        "foliage": "mat-foliage-green"
+      }
+    },
+    {
+      "id": "sh-obj-44",
+      "floorId": "floor-ground",
+      "catalogId": "garden-shrub",
+      "name": "Garden Shrub",
+      "position": {
+        "x": 5.2,
+        "y": 22.8
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 1,
+        "depth": 1,
+        "height": 0.85
+      },
+      "materialSlots": {
+        "foliage": "mat-foliage-green"
+      }
+    },
+    {
+      "id": "sh-obj-45",
+      "floorId": "floor-ground",
+      "catalogId": "box-hedge",
+      "name": "Trimmed Boxwood Hedge",
+      "position": {
+        "x": 3.5,
+        "y": 28.6
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 2.2,
+        "depth": 0.6,
+        "height": 1.1
+      },
+      "materialSlots": {
+        "foliage": "mat-foliage-pine"
+      }
+    },
+    {
+      "id": "sh-obj-46",
+      "floorId": "floor-ground",
+      "catalogId": "path-light",
+      "name": "Garden Path Bollard Light",
+      "position": {
+        "x": 9.2,
+        "y": 22.5
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.16,
+        "depth": 0.16,
+        "height": 0.62
+      },
+      "materialSlots": {
+        "body": "mat-metal-black",
+        "lens": "mat-paint-white"
+      }
+    },
+    {
+      "id": "sh-obj-47",
+      "floorId": "floor-ground",
+      "catalogId": "path-light",
+      "name": "Garden Path Bollard Light",
+      "position": {
+        "x": 9.2,
+        "y": 25.5
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.16,
+        "depth": 0.16,
+        "height": 0.62
+      },
+      "materialSlots": {
+        "body": "mat-metal-black",
+        "lens": "mat-paint-white"
+      }
+    },
+    {
+      "id": "sh-obj-48",
+      "floorId": "floor-ground",
+      "catalogId": "post-lamp",
+      "name": "Exterior Post Lamp",
+      "position": {
+        "x": 12.2,
+        "y": 28.5
+      },
+      "elevation": 0,
+      "rotationDeg": 0,
+      "size": {
+        "width": 0.32,
+        "depth": 0.32,
+        "height": 2.3
+      },
+      "materialSlots": {
+        "post": "mat-metal-black",
+        "lantern": "mat-paint-white"
+      }
+    }
+  ],
+  "siteAreas": [
+    {
+      "id": "sh-site-lawn",
+      "kind": "lawn",
+      "polygon": [
+        {
+          "x": 0.5,
+          "y": 0.5
+        },
+        {
+          "x": 19.5,
+          "y": 0.5
+        },
+        {
+          "x": 19.5,
+          "y": 29.5
+        },
+        {
+          "x": 0.5,
+          "y": 29.5
+        }
+      ],
+      "materialId": "mat-ground-grass"
+    },
+    {
+      "id": "sh-site-driveway",
+      "kind": "driveway",
+      "polygon": [
+        {
+          "x": 13,
+          "y": 20.4
+        },
+        {
+          "x": 17.2,
+          "y": 20.4
+        },
+        {
+          "x": 17.2,
+          "y": 29.5
+        },
+        {
+          "x": 13,
+          "y": 29.5
+        }
+      ],
+      "materialId": "mat-concrete-driveway"
+    },
+    {
+      "id": "sh-site-path",
+      "kind": "path",
+      "polygon": [
+        {
+          "x": 9.6,
+          "y": 20.2
+        },
+        {
+          "x": 11.4,
+          "y": 20.2
+        },
+        {
+          "x": 11.4,
+          "y": 29.5
+        },
+        {
+          "x": 9.6,
+          "y": 29.5
+        }
+      ],
+      "materialId": "mat-ground-gravel"
+    },
+    {
+      "id": "sh-site-patio",
+      "kind": "patio",
+      "polygon": [
+        {
+          "x": 4.5,
+          "y": 5.2
+        },
+        {
+          "x": 14.5,
+          "y": 5.2
+        },
+        {
+          "x": 14.5,
+          "y": 9.8
+        },
+        {
+          "x": 4.5,
+          "y": 9.8
+        }
+      ],
+      "materialId": "mat-stone-limestone"
+    },
+    {
+      "id": "sh-site-garden",
+      "kind": "garden-bed",
+      "polygon": [
+        {
+          "x": 1,
+          "y": 21
+        },
+        {
+          "x": 7.5,
+          "y": 21
+        },
+        {
+          "x": 7.5,
+          "y": 24.5
+        },
+        {
+          "x": 1,
+          "y": 24.5
+        }
+      ],
+      "materialId": "mat-ground-soil"
+    }
+  ],
+  "materials": {
+    "mat-paint-white": {
+      "id": "mat-paint-white",
+      "name": "Gallery White Paint",
+      "category": "paint",
+      "color": "#f5f4f0",
+      "roughness": 0.85,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "none",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 12,
+      "costUnit": "m2"
+    },
+    "mat-paint-warm-grey": {
+      "id": "mat-paint-warm-grey",
+      "name": "Warm Plaster",
+      "category": "paint",
+      "color": "#e6e2da",
+      "roughness": 0.88,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "none",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 14,
+      "costUnit": "m2"
+    },
+    "mat-paint-sage": {
+      "id": "mat-paint-sage",
+      "name": "Soft Sage Paint",
+      "category": "paint",
+      "color": "#c9d4c5",
+      "roughness": 0.85,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "none",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 15,
+      "costUnit": "m2"
+    },
+    "mat-paint-slate": {
+      "id": "mat-paint-slate",
+      "name": "Slate Blue Paint",
+      "category": "paint",
+      "color": "#4e6073",
+      "roughness": 0.82,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "none",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 15,
+      "costUnit": "m2"
+    },
+    "mat-facade-stucco": {
+      "id": "mat-facade-stucco",
+      "name": "Ivory Stucco Facade",
+      "category": "paint",
+      "color": "#ebe6dc",
+      "roughness": 0.92,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "concrete",
+      "textureScale": 1.2,
+      "textureRotationDeg": 0,
+      "unitCost": 34,
+      "costUnit": "m2"
+    },
+    "mat-facade-brick": {
+      "id": "mat-facade-brick",
+      "name": "Warm Clay Brick",
+      "category": "stone",
+      "color": "#9e5a44",
+      "roughness": 0.88,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "brick",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 68,
+      "costUnit": "m2"
+    },
+    "mat-facade-cedar": {
+      "id": "mat-facade-cedar",
+      "name": "Cedar Siding",
+      "category": "wood",
+      "color": "#a9744f",
+      "roughness": 0.72,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "plank",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 58,
+      "costUnit": "m2"
+    },
+    "mat-wood-oak": {
+      "id": "mat-wood-oak",
+      "name": "Natural White Oak",
+      "category": "wood",
+      "color": "#c49a6c",
+      "roughness": 0.62,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "plank",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 65,
+      "costUnit": "m2"
+    },
+    "mat-wood-walnut": {
+      "id": "mat-wood-walnut",
+      "name": "American Walnut",
+      "category": "wood",
+      "color": "#6b4730",
+      "roughness": 0.55,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "wood",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 82,
+      "costUnit": "m2"
+    },
+    "mat-wood-birch": {
+      "id": "mat-wood-birch",
+      "name": "Pale Birch",
+      "category": "wood",
+      "color": "#dfd0b8",
+      "roughness": 0.6,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "wood",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 54,
+      "costUnit": "m2"
+    },
+    "mat-tile-ceramic": {
+      "id": "mat-tile-ceramic",
+      "name": "Matte Ceramic Tile",
+      "category": "tile",
+      "color": "#dcdad5",
+      "roughness": 0.45,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "tile",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 48,
+      "costUnit": "m2"
+    },
+    "mat-tile-slate": {
+      "id": "mat-tile-slate",
+      "name": "Charcoal Slate Tile",
+      "category": "tile",
+      "color": "#4c5157",
+      "roughness": 0.58,
+      "metalness": 0.04,
+      "opacity": 1,
+      "pattern": "tile",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 56,
+      "costUnit": "m2"
+    },
+    "mat-tile-terracotta": {
+      "id": "mat-tile-terracotta",
+      "name": "Terracotta Paver",
+      "category": "tile",
+      "color": "#b86847",
+      "roughness": 0.78,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "tile",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 44,
+      "costUnit": "m2"
+    },
+    "mat-stone-limestone": {
+      "id": "mat-stone-limestone",
+      "name": "Honed Limestone",
+      "category": "stone",
+      "color": "#cfc7b8",
+      "roughness": 0.76,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "stone",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 75,
+      "costUnit": "m2"
+    },
+    "mat-stone-marble": {
+      "id": "mat-stone-marble",
+      "name": "White Carrara Marble",
+      "category": "stone",
+      "color": "#eef0f2",
+      "roughness": 0.28,
+      "metalness": 0.02,
+      "opacity": 1,
+      "pattern": "stone",
+      "textureScale": 1.5,
+      "textureRotationDeg": 0,
+      "unitCost": 110,
+      "costUnit": "m2"
+    },
+    "mat-concrete-smooth": {
+      "id": "mat-concrete-smooth",
+      "name": "Architectural Concrete",
+      "category": "concrete",
+      "color": "#a3a6a8",
+      "roughness": 0.86,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "concrete",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 135,
+      "costUnit": "m3"
+    },
+    "mat-concrete-driveway": {
+      "id": "mat-concrete-driveway",
+      "name": "Brushed Concrete Paving",
+      "category": "concrete",
+      "color": "#8f9396",
+      "roughness": 0.9,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "concrete",
+      "textureScale": 1.5,
+      "textureRotationDeg": 0,
+      "unitCost": 42,
+      "costUnit": "m2"
+    },
+    "mat-metal-black": {
+      "id": "mat-metal-black",
+      "name": "Matte Black Steel",
+      "category": "metal",
+      "color": "#282c30",
+      "roughness": 0.42,
+      "metalness": 0.85,
+      "opacity": 1,
+      "pattern": "none",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 90,
+      "costUnit": "m2"
+    },
+    "mat-metal-steel": {
+      "id": "mat-metal-steel",
+      "name": "Brushed Stainless",
+      "category": "metal",
+      "color": "#c5cbd1",
+      "roughness": 0.3,
+      "metalness": 0.9,
+      "opacity": 1,
+      "pattern": "none",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 95,
+      "costUnit": "m2"
+    },
+    "mat-metal-brass": {
+      "id": "mat-metal-brass",
+      "name": "Warm Brushed Brass",
+      "category": "metal",
+      "color": "#c7a454",
+      "roughness": 0.34,
+      "metalness": 0.88,
+      "opacity": 1,
+      "pattern": "none",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 120,
+      "costUnit": "m2"
+    },
+    "mat-glass-clear": {
+      "id": "mat-glass-clear",
+      "name": "Architectural Clear Glass",
+      "category": "glass",
+      "color": "#c6e2f2",
+      "roughness": 0.08,
+      "metalness": 0.1,
+      "opacity": 0.28,
+      "pattern": "none",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 140,
+      "costUnit": "m2"
+    },
+    "mat-fabric-linen": {
+      "id": "mat-fabric-linen",
+      "name": "Oatmeal Linen",
+      "category": "fabric",
+      "color": "#d8cfc0",
+      "roughness": 0.92,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "fabric",
+      "textureScale": 2,
+      "textureRotationDeg": 0,
+      "unitCost": 35,
+      "costUnit": "m2"
+    },
+    "mat-fabric-charcoal": {
+      "id": "mat-fabric-charcoal",
+      "name": "Charcoal Boucle",
+      "category": "fabric",
+      "color": "#464a50",
+      "roughness": 0.94,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "fabric",
+      "textureScale": 2,
+      "textureRotationDeg": 0,
+      "unitCost": 40,
+      "costUnit": "m2"
+    },
+    "mat-fabric-navy": {
+      "id": "mat-fabric-navy",
+      "name": "Deep Navy Textile",
+      "category": "fabric",
+      "color": "#2d425c",
+      "roughness": 0.9,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "fabric",
+      "textureScale": 2,
+      "textureRotationDeg": 0,
+      "unitCost": 38,
+      "costUnit": "m2"
+    },
+    "mat-fabric-terracotta": {
+      "id": "mat-fabric-terracotta",
+      "name": "Rust Accent Fabric",
+      "category": "fabric",
+      "color": "#b56345",
+      "roughness": 0.9,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "fabric",
+      "textureScale": 2,
+      "textureRotationDeg": 0,
+      "unitCost": 38,
+      "costUnit": "m2"
+    },
+    "mat-ground-grass": {
+      "id": "mat-ground-grass",
+      "name": "Manicured Lawn",
+      "category": "ground",
+      "color": "#6b9454",
+      "roughness": 0.95,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "grass",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 18,
+      "costUnit": "m2"
+    },
+    "mat-ground-gravel": {
+      "id": "mat-ground-gravel",
+      "name": "Pea Gravel Path",
+      "category": "ground",
+      "color": "#bdb7aa",
+      "roughness": 0.95,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "gravel",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 22,
+      "costUnit": "m2"
+    },
+    "mat-ground-soil": {
+      "id": "mat-ground-soil",
+      "name": "Garden Mulch Bed",
+      "category": "ground",
+      "color": "#5c4635",
+      "roughness": 0.96,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "gravel",
+      "textureScale": 1.2,
+      "textureRotationDeg": 0,
+      "unitCost": 16,
+      "costUnit": "m2"
+    },
+    "mat-foliage-green": {
+      "id": "mat-foliage-green",
+      "name": "Canopy Foliage",
+      "category": "ground",
+      "color": "#46733c",
+      "roughness": 0.9,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "grass",
+      "textureScale": 1.5,
+      "textureRotationDeg": 0,
+      "unitCost": null,
+      "costUnit": "unit"
+    },
+    "mat-foliage-pine": {
+      "id": "mat-foliage-pine",
+      "name": "Evergreen Needles",
+      "category": "ground",
+      "color": "#2f5434",
+      "roughness": 0.88,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "grass",
+      "textureScale": 1.5,
+      "textureRotationDeg": 0,
+      "unitCost": null,
+      "costUnit": "unit"
+    },
+    "mat-roof-slate": {
+      "id": "mat-roof-slate",
+      "name": "Anthracite Roof Shingle",
+      "category": "roofing",
+      "color": "#3c4047",
+      "roughness": 0.78,
+      "metalness": 0.08,
+      "opacity": 1,
+      "pattern": "roof-tile",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 62,
+      "costUnit": "m2"
+    },
+    "mat-roof-clay": {
+      "id": "mat-roof-clay",
+      "name": "Mediterranean Clay Tile",
+      "category": "roofing",
+      "color": "#a35139",
+      "roughness": 0.76,
+      "metalness": 0,
+      "opacity": 1,
+      "pattern": "roof-tile",
+      "textureScale": 1,
+      "textureRotationDeg": 0,
+      "unitCost": 70,
+      "costUnit": "m2"
+    }
+  },
+  "cameras": [
+    {
+      "id": "sh-cam-street",
+      "name": "Street View",
+      "position": [
+        10,
+        2.2,
+        34
+      ],
+      "target": [
+        10,
+        3.2,
+        15
+      ],
+      "fov": 45
+    },
+    {
+      "id": "sh-cam-garden",
+      "name": "Rear Garden Aerial",
+      "position": [
+        24,
+        14,
+        2
+      ],
+      "target": [
+        10,
+        2.5,
+        14
+      ],
+      "fov": 45
+    }
+  ],
+  "tracingImages": [],
+  "lighting": {
+    "preset": "day",
+    "sunAzimuthDeg": 145,
+    "sunElevationDeg": 48,
+    "exposure": 1,
+    "shadows": true
+  }
+}
